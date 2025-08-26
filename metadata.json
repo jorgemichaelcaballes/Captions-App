@@ -1,0 +1,5 @@
+{
+  "name": "Caption Command Center",
+  "description": "An AI-powered assistant to generate social media captions trained on a specific brand voice, with tools for styling and improving text.",
+  "requestFramePermissions": []
+}
